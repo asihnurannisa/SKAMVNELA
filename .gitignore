@@ -1,0 +1,20 @@
+# Database / backup
+*.sql
+*.sql.gz
+*.zip
+
+# Local environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
